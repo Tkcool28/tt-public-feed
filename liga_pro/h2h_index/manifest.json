@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
-  "generated_at_utc": "2026-12-12T06:42:03.077758+00:00",
-  "source_snapshot_id": "974a6e5d9dce3736c779782b8eefac28a864c283d1aac16b1bd9ad1d8b84f898",
+  "generated_at_utc": "2026-12-12T18:42:00.611619+00:00",
+  "source_snapshot_id": "f08e435baafa1200fb132f05ef9c232cec9d8be82b8cdf7516d535cc4afa4e53",
   "history_first_date_utc": "2022-01-01T09:00:00+00:00",
-  "history_last_date_utc": "2026-12-12T04:30:29.181000+00:00",
-  "pair_count": 29972,
+  "history_last_date_utc": "2026-12-12T18:03:48.663000+00:00",
+  "pair_count": 29981,
   "shard_count": 16,
   "sharding": {
     "strategy": "sha256(pair_key) mod shard_count",
@@ -15,7 +15,7 @@
     {
       "shard_id": "00",
       "path": "shards/00.json",
-      "pair_count": 1901
+      "pair_count": 1902
     },
     {
       "shard_id": "01",
@@ -40,7 +40,7 @@
     {
       "shard_id": "05",
       "path": "shards/05.json",
-      "pair_count": 1912
+      "pair_count": 1913
     },
     {
       "shard_id": "06",
@@ -50,22 +50,22 @@
     {
       "shard_id": "07",
       "path": "shards/07.json",
-      "pair_count": 1866
+      "pair_count": 1867
     },
     {
       "shard_id": "08",
       "path": "shards/08.json",
-      "pair_count": 1891
+      "pair_count": 1892
     },
     {
       "shard_id": "09",
       "path": "shards/09.json",
-      "pair_count": 1782
+      "pair_count": 1784
     },
     {
       "shard_id": "10",
       "path": "shards/10.json",
-      "pair_count": 1884
+      "pair_count": 1885
     },
     {
       "shard_id": "11",
@@ -90,7 +90,7 @@
     {
       "shard_id": "15",
       "path": "shards/15.json",
-      "pair_count": 1782
+      "pair_count": 1784
     }
   ]
 }
