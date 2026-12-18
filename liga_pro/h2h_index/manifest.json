@@ -1,10 +1,10 @@
 {
   "schema_version": "2.0.0",
-  "generated_at_utc": "2026-12-18T06:42:01.092588+00:00",
-  "source_snapshot_id": "3173b6234dbd0a68a4eac3ecf198194709fe60a9b35fcf63ff1f08c69542fc3c",
+  "generated_at_utc": "2026-12-18T18:42:00.625263+00:00",
+  "source_snapshot_id": "a23ab588b0946407c93cb22e9003fef08931bbfe7d4151fcb2508196b2695359",
   "history_first_date_utc": "2022-01-01T09:00:00+00:00",
-  "history_last_date_utc": "2026-12-18T04:30:16.663000+00:00",
-  "pair_count": 30041,
+  "history_last_date_utc": "2026-12-18T18:00:10.385000+00:00",
+  "pair_count": 30055,
   "shard_count": 16,
   "sharding": {
     "strategy": "sha256(pair_key) mod shard_count",
@@ -15,7 +15,7 @@
     {
       "shard_id": "00",
       "path": "shards/00.json",
-      "pair_count": 1907
+      "pair_count": 1908
     },
     {
       "shard_id": "01",
@@ -25,17 +25,17 @@
     {
       "shard_id": "02",
       "path": "shards/02.json",
-      "pair_count": 1931
+      "pair_count": 1932
     },
     {
       "shard_id": "03",
       "path": "shards/03.json",
-      "pair_count": 1880
+      "pair_count": 1881
     },
     {
       "shard_id": "04",
       "path": "shards/04.json",
-      "pair_count": 1808
+      "pair_count": 1809
     },
     {
       "shard_id": "05",
@@ -45,7 +45,7 @@
     {
       "shard_id": "06",
       "path": "shards/06.json",
-      "pair_count": 1862
+      "pair_count": 1863
     },
     {
       "shard_id": "07",
@@ -60,12 +60,12 @@
     {
       "shard_id": "09",
       "path": "shards/09.json",
-      "pair_count": 1789
+      "pair_count": 1790
     },
     {
       "shard_id": "10",
       "path": "shards/10.json",
-      "pair_count": 1890
+      "pair_count": 1892
     },
     {
       "shard_id": "11",
@@ -75,12 +75,12 @@
     {
       "shard_id": "12",
       "path": "shards/12.json",
-      "pair_count": 1886
+      "pair_count": 1889
     },
     {
       "shard_id": "13",
       "path": "shards/13.json",
-      "pair_count": 1970
+      "pair_count": 1972
     },
     {
       "shard_id": "14",
@@ -90,7 +90,7 @@
     {
       "shard_id": "15",
       "path": "shards/15.json",
-      "pair_count": 1786
+      "pair_count": 1787
     }
   ]
 }
