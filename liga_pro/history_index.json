@@ -1,7 +1,7 @@
 {
   "first_available_date_utc": "2022-01-01",
-  "generated_at_utc": "2026-12-20T06:42:00.301367+00:00",
-  "latest_available_date_utc": "2026-12-20",
+  "generated_at_utc": "2026-12-20T18:42:01.073699+00:00",
+  "latest_available_date_utc": "2026-12-21",
   "partitions": [
     {
       "cancelled_or_abandoned_count": 0,
@@ -21773,19 +21773,31 @@
     },
     {
       "cancelled_or_abandoned_count": 0,
-      "completed_count": 30,
+      "completed_count": 146,
       "date_utc": "2026-12-20",
-      "file_sha256": "844437ffad481377034b5ffcf0a4069d1f30be9d7354cf552b988ca201ff74a7",
-      "last_updated_at_utc": "2026-12-20T06:42:00.301367+00:00",
+      "file_sha256": "4c3fb148abb09754715a85714e933b58553a7892aa490ab9ce73a4c19b539981",
+      "last_updated_at_utc": "2026-12-20T18:42:01.073699+00:00",
       "maximum_match_id": 328608,
       "minimum_match_id": 328251,
       "path": "liga_pro/history/2026/12/2026-12-20.csv",
+      "row_count": 196,
+      "scheduled_count": 46
+    },
+    {
+      "cancelled_or_abandoned_count": 0,
+      "completed_count": 0,
+      "date_utc": "2026-12-21",
+      "file_sha256": "0ccc267cc041bd6266a80f58b8b864cfb3ed60030e54b83ded10cdc87569ca91",
+      "last_updated_at_utc": "2026-12-20T18:42:01.073699+00:00",
+      "maximum_match_id": 328804,
+      "minimum_match_id": 328447,
+      "path": "liga_pro/history/2026/12/2026-12-21.csv",
       "row_count": 190,
-      "scheduled_count": 160
+      "scheduled_count": 190
     }
   ],
   "schema_version": "2.0.0",
   "source": "api.league-pro.com",
-  "total_partition_count": 1815,
-  "total_unique_match_count": 303925
+  "total_partition_count": 1816,
+  "total_unique_match_count": 304121
 }
