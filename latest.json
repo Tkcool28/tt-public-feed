@@ -1,11 +1,11 @@
 {
-  "snapshot_id": "0e2e4ecd4d7fd1856d0d44a42b7ae415cdd8c6034062f56f4a0409e094a25d10",
-  "fetched_at_utc": "2026-12-24T18:40:40.363682+00:00",
-  "fetched_at_mountain": "2026-12-24T11:40:40.363682-07:00",
+  "snapshot_id": "27853e92d0d36bee2ad6c08649224d84fc868f38a5746fcad9f80063b1cd83ab",
+  "fetched_at_utc": "2026-12-25T06:40:06.925644+00:00",
+  "fetched_at_mountain": "2026-12-24T23:40:06.925644-07:00",
   "primary_source": "parlayapi",
   "source_status": "ok",
-  "event_count": 55,
-  "bookmaker_count": 1,
+  "event_count": 59,
+  "bookmaker_count": 2,
   "draftkings_event_count": 0,
   "tt_elite_event_count": 0,
   "events_found": true,
@@ -13,30 +13,30 @@
   "events": [
     {
       "source": "parlayapi",
-      "source_event_id": "2c04415c34c16a3e8e0a944c3d8b23d2",
+      "source_event_id": "dd4df0bdf5aaedab546e0deb50cfa5b6",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:05:00Z",
-      "commence_time_mountain": "2026-12-24T13:05:00-07:00",
-      "home_team": "Andrii Derevianko",
-      "away_team": "Volodymyr Savoliuk",
+      "commence_time_utc": "2026-12-25T08:30:00Z",
+      "commence_time_mountain": "2026-12-25T01:30:00-07:00",
+      "home_team": "Ales Bayer",
+      "away_team": "Petr Zmuda",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Andrii Derevianko",
-              "decimal_price": 1.833,
-              "american_price": -120
+              "outcome_name": "Ales Bayer",
+              "decimal_price": 1.769,
+              "american_price": -130
             },
             {
-              "outcome_name": "Volodymyr Savoliuk",
-              "decimal_price": 1.833,
-              "american_price": -120
+              "outcome_name": "Petr Zmuda",
+              "decimal_price": 1.909,
+              "american_price": -110
             }
           ]
         }
@@ -51,14 +51,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Andrii Derevianko",
-            "decimal_price": 1.833,
-            "american_price": -120
+            "outcome_name": "Ales Bayer",
+            "decimal_price": 1.769,
+            "american_price": -130
           },
           {
-            "outcome_name": "Volodymyr Savoliuk",
-            "decimal_price": 1.833,
-            "american_price": -120
+            "outcome_name": "Petr Zmuda",
+            "decimal_price": 1.909,
+            "american_price": -110
           }
         ]
       },
@@ -66,76 +66,23 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "826267f9a8919b3c774d90e635f74d1d",
+      "source_event_id": "6cfa4b3d8c9d358e3f8858537d102bf6",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:05:00Z",
-      "commence_time_mountain": "2026-12-24T12:05:00-07:00",
+      "commence_time_utc": "2026-12-25T08:05:00Z",
+      "commence_time_mountain": "2026-12-25T01:05:00-07:00",
       "home_team": "Andrii Lifanov",
       "away_team": "Denys Boltenkov",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
               "outcome_name": "Andrii Lifanov",
-              "decimal_price": 2.0,
-              "american_price": 100
-            },
-            {
-              "outcome_name": "Denys Boltenkov",
-              "decimal_price": 1.714,
-              "american_price": -140
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Andrii Lifanov",
-            "decimal_price": 2.0,
-            "american_price": 100
-          },
-          {
-            "outcome_name": "Denys Boltenkov",
-            "decimal_price": 1.714,
-            "american_price": -140
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "6bc2e142e01e506f2fe7fb8b0c3363a1",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:05:00Z",
-      "commence_time_mountain": "2026-12-24T13:05:00-07:00",
-      "home_team": "Anton Yakovenko",
-      "away_team": "Denys Boltenkov",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Anton Yakovenko",
               "decimal_price": 1.645,
               "american_price": -155
             },
@@ -157,7 +104,7 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Anton Yakovenko",
+            "outcome_name": "Andrii Lifanov",
             "decimal_price": 1.645,
             "american_price": -155
           },
@@ -172,28 +119,293 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "2870c80943010489f52647f1037c239b",
+      "source_event_id": "b18055996c3c5c402e627a28dc10241d",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:00:00Z",
-      "commence_time_mountain": "2026-12-24T13:00:00-07:00",
-      "home_team": "Dalimil Machander",
-      "away_team": "Lukas Martinak",
+      "commence_time_utc": "2026-12-25T08:40:00Z",
+      "commence_time_mountain": "2026-12-25T01:40:00-07:00",
+      "home_team": "Anna Rzhevska",
+      "away_team": "Iolanta Yevtodii",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Dalimil Machander",
+              "outcome_name": "Anna Rzhevska",
+              "decimal_price": 2.95,
+              "american_price": 195
+            },
+            {
+              "outcome_name": "Iolanta Yevtodii",
+              "decimal_price": 1.345,
+              "american_price": -290
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Anna Rzhevska",
+            "decimal_price": 2.95,
+            "american_price": 195
+          },
+          {
+            "outcome_name": "Iolanta Yevtodii",
+            "decimal_price": 1.345,
+            "american_price": -290
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "62b616851f06f16dcb2544c280424b75",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:35:00Z",
+      "commence_time_mountain": "2026-12-25T00:35:00-07:00",
+      "home_team": "Arsenii Lobanov",
+      "away_team": "Andrii Troian",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Arsenii Lobanov",
+              "decimal_price": 1.244,
+              "american_price": -410
+            },
+            {
+              "outcome_name": "Andrii Troian",
+              "decimal_price": 3.6,
+              "american_price": 260
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Arsenii Lobanov",
+            "decimal_price": 1.244,
+            "american_price": -410
+          },
+          {
+            "outcome_name": "Andrii Troian",
+            "decimal_price": 3.6,
+            "american_price": 260
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "88b08e4d1bb1af5cfa51166cbacce649",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:35:00Z",
+      "commence_time_mountain": "2026-12-25T00:35:00-07:00",
+      "home_team": "Artem Azarov",
+      "away_team": "Ivan Yelfimov",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Artem Azarov",
+              "decimal_price": 2.75,
+              "american_price": 175
+            },
+            {
+              "outcome_name": "Ivan Yelfimov",
+              "decimal_price": 1.392,
+              "american_price": -255
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Artem Azarov",
+            "decimal_price": 2.75,
+            "american_price": 175
+          },
+          {
+            "outcome_name": "Ivan Yelfimov",
+            "decimal_price": 1.392,
+            "american_price": -255
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "9b4d12c0c7c407771932e2bf6652bc3f",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:35:00Z",
+      "commence_time_mountain": "2026-12-25T00:35:00-07:00",
+      "home_team": "Avraham Nazrin",
+      "away_team": "Vitalii Krokhmal",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Avraham Nazrin",
+              "decimal_price": 1.392,
+              "american_price": -255
+            },
+            {
+              "outcome_name": "Vitalii Krokhmal",
+              "decimal_price": 2.75,
+              "american_price": 175
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Avraham Nazrin",
+            "decimal_price": 1.392,
+            "american_price": -255
+          },
+          {
+            "outcome_name": "Vitalii Krokhmal",
+            "decimal_price": 2.75,
+            "american_price": 175
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "12eecdc1cb01a8943e134bcb55348deb",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T06:35:00Z",
+      "commence_time_mountain": "2026-12-24T23:35:00-07:00",
+      "home_team": "Bohdan Zaika",
+      "away_team": "Andrii Troian",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Bohdan Zaika",
+              "decimal_price": 1.317,
+              "american_price": -315
+            },
+            {
+              "outcome_name": "Andrii Troian",
+              "decimal_price": 3.1,
+              "american_price": 210
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Bohdan Zaika",
+            "decimal_price": 1.317,
+            "american_price": -315
+          },
+          {
+            "outcome_name": "Andrii Troian",
+            "decimal_price": 3.1,
+            "american_price": 210
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "d497a15d1dff3441dee0bd936d414339",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:35:00Z",
+      "commence_time_mountain": "2026-12-25T01:35:00-07:00",
+      "home_team": "Bohdan Zaika",
+      "away_team": "Yaroslav Kovshun",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Bohdan Zaika",
               "decimal_price": 2.0,
               "american_price": 100
             },
             {
-              "outcome_name": "Lukas Martinak",
+              "outcome_name": "Yaroslav Kovshun",
               "decimal_price": 1.714,
               "american_price": -140
             }
@@ -210,12 +422,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Dalimil Machander",
+            "outcome_name": "Bohdan Zaika",
             "decimal_price": 2.0,
             "american_price": 100
           },
           {
-            "outcome_name": "Lukas Martinak",
+            "outcome_name": "Yaroslav Kovshun",
             "decimal_price": 1.714,
             "american_price": -140
           }
@@ -225,242 +437,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "4fc8a273491c4d60a6e3b981fc996c6f",
+      "source_event_id": "f4ddca7062a4591b6aad7e9cafb5a826",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:30:00Z",
-      "commence_time_mountain": "2026-12-24T14:30:00-07:00",
-      "home_team": "Dalimil Machander",
-      "away_team": "Petr Hejl Jnr",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Dalimil Machander",
-              "decimal_price": 1.588,
-              "american_price": -170
-            },
-            {
-              "outcome_name": "Petr Hejl Jnr",
-              "decimal_price": 2.2,
-              "american_price": 120
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Dalimil Machander",
-            "decimal_price": 1.588,
-            "american_price": -170
-          },
-          {
-            "outcome_name": "Petr Hejl Jnr",
-            "decimal_price": 2.2,
-            "american_price": 120
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "e96b0ce70daf98dd905dca338c6d63f9",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:00:00Z",
-      "commence_time_mountain": "2026-12-24T12:00:00-07:00",
-      "home_team": "Daniel Langer",
-      "away_team": "Dalimil Machander",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Daniel Langer",
-              "decimal_price": 1.556,
-              "american_price": -180
-            },
-            {
-              "outcome_name": "Dalimil Machander",
-              "decimal_price": 2.25,
-              "american_price": 125
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Daniel Langer",
-            "decimal_price": 1.556,
-            "american_price": -180
-          },
-          {
-            "outcome_name": "Dalimil Machander",
-            "decimal_price": 2.25,
-            "american_price": 125
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "d3629f6e38599d1bca84b08e879d6232",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:00:00Z",
-      "commence_time_mountain": "2026-12-24T14:00:00-07:00",
-      "home_team": "Daniel Langer",
-      "away_team": "Lukas Martinak",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Daniel Langer",
-              "decimal_price": 2.0,
-              "american_price": 100
-            },
-            {
-              "outcome_name": "Lukas Martinak",
-              "decimal_price": 1.714,
-              "american_price": -140
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Daniel Langer",
-            "decimal_price": 2.0,
-            "american_price": 100
-          },
-          {
-            "outcome_name": "Lukas Martinak",
-            "decimal_price": 1.714,
-            "american_price": -140
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "c1be1913f67ad037d2f6d8de46c776ae",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:30:00Z",
-      "commence_time_mountain": "2026-12-24T13:30:00-07:00",
-      "home_team": "Daniel Priesol",
-      "away_team": "Tomas Milkov",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Daniel Priesol",
-              "decimal_price": 2.6,
-              "american_price": 160
-            },
-            {
-              "outcome_name": "Tomas Milkov",
-              "decimal_price": 1.435,
-              "american_price": -230
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Daniel Priesol",
-            "decimal_price": 2.6,
-            "american_price": 160
-          },
-          {
-            "outcome_name": "Tomas Milkov",
-            "decimal_price": 1.435,
-            "american_price": -230
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "2acb4637cbacd51a589e07657e36498f",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T18:40:00Z",
-      "commence_time_mountain": "2026-12-24T11:40:00-07:00",
+      "commence_time_utc": "2026-12-25T08:10:00Z",
+      "commence_time_mountain": "2026-12-25T01:10:00-07:00",
       "home_team": "Daria Kovalova",
-      "away_team": "Ulana Dronova",
+      "away_team": "Alina Ovriakh",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
               "outcome_name": "Daria Kovalova",
-              "decimal_price": 1.278,
-              "american_price": -360
+              "decimal_price": 2.45,
+              "american_price": 145
             },
             {
-              "outcome_name": "Ulana Dronova",
-              "decimal_price": 3.35,
-              "american_price": 235
+              "outcome_name": "Alina Ovriakh",
+              "decimal_price": 1.488,
+              "american_price": -205
             }
           ]
         }
@@ -476,13 +476,13 @@
         "outcomes": [
           {
             "outcome_name": "Daria Kovalova",
-            "decimal_price": 1.278,
-            "american_price": -360
+            "decimal_price": 2.45,
+            "american_price": 145
           },
           {
-            "outcome_name": "Ulana Dronova",
-            "decimal_price": 3.35,
-            "american_price": 235
+            "outcome_name": "Alina Ovriakh",
+            "decimal_price": 1.488,
+            "american_price": -205
           }
         ]
       },
@@ -490,30 +490,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "13bac68ddd0c609b7659efdae488a0ed",
+      "source_event_id": "75571bdf6706381f3f49c1844e4418ae",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T22:00:00Z",
-      "commence_time_mountain": "2026-12-24T15:00:00-07:00",
-      "home_team": "Denys Shcherbak",
-      "away_team": "Dmytro Neborak",
+      "commence_time_utc": "2026-12-25T07:30:00Z",
+      "commence_time_mountain": "2026-12-25T00:30:00-07:00",
+      "home_team": "David Horak",
+      "away_team": "Martin Sochor",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Denys Shcherbak",
-              "decimal_price": 1.833,
-              "american_price": -120
+              "outcome_name": "David Horak",
+              "decimal_price": 1.714,
+              "american_price": -140
             },
             {
-              "outcome_name": "Dmytro Neborak",
-              "decimal_price": 1.833,
-              "american_price": -120
+              "outcome_name": "Martin Sochor",
+              "decimal_price": 2.0,
+              "american_price": 100
             }
           ]
         }
@@ -528,14 +528,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Denys Shcherbak",
-            "decimal_price": 1.833,
-            "american_price": -120
+            "outcome_name": "David Horak",
+            "decimal_price": 1.714,
+            "american_price": -140
           },
           {
-            "outcome_name": "Dmytro Neborak",
-            "decimal_price": 1.833,
-            "american_price": -120
+            "outcome_name": "Martin Sochor",
+            "decimal_price": 2.0,
+            "american_price": 100
           }
         ]
       },
@@ -543,28 +543,134 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "9f4aab5cc4673d9c0da13d48d56868b7",
+      "source_event_id": "adbc665d4e3a6b476a0fb0ede1ee2562",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:15:00Z",
-      "commence_time_mountain": "2026-12-24T14:15:00-07:00",
-      "home_team": "Dmytro Palii",
-      "away_team": "Vasyl Moshovskyi",
+      "commence_time_utc": "2026-12-25T07:25:00Z",
+      "commence_time_mountain": "2026-12-25T00:25:00-07:00",
+      "home_team": "Davyd Lysak",
+      "away_team": "Yuriy Shcherbak",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Dmytro Palii",
+              "outcome_name": "Davyd Lysak",
+              "decimal_price": 3.35,
+              "american_price": 235
+            },
+            {
+              "outcome_name": "Yuriy Shcherbak",
+              "decimal_price": 1.278,
+              "american_price": -360
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Davyd Lysak",
+            "decimal_price": 3.35,
+            "american_price": 235
+          },
+          {
+            "outcome_name": "Yuriy Shcherbak",
+            "decimal_price": 1.278,
+            "american_price": -360
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "66923da609b992d2407b0d5149997c3f",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T09:00:00Z",
+      "commence_time_mountain": "2026-12-25T02:00:00-07:00",
+      "home_team": "Dmytro Prylepa",
+      "away_team": "Oleh Kurylenko",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Dmytro Prylepa",
+              "decimal_price": 2.2,
+              "american_price": 120
+            },
+            {
+              "outcome_name": "Oleh Kurylenko",
+              "decimal_price": 1.588,
+              "american_price": -170
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Dmytro Prylepa",
+            "decimal_price": 2.2,
+            "american_price": 120
+          },
+          {
+            "outcome_name": "Oleh Kurylenko",
+            "decimal_price": 1.588,
+            "american_price": -170
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "e2271f67fa72998caf30f34fcf72ae9b",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:00:00Z",
+      "commence_time_mountain": "2026-12-25T00:00:00-07:00",
+      "home_team": "Dmytro Prylepa",
+      "away_team": "Serhii Maliuk",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Dmytro Prylepa",
               "decimal_price": 2.1,
               "american_price": 110
             },
             {
-              "outcome_name": "Vasyl Moshovskyi",
+              "outcome_name": "Serhii Maliuk",
               "decimal_price": 1.645,
               "american_price": -155
             }
@@ -581,12 +687,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Dmytro Palii",
+            "outcome_name": "Dmytro Prylepa",
             "decimal_price": 2.1,
             "american_price": 110
           },
           {
-            "outcome_name": "Vasyl Moshovskyi",
+            "outcome_name": "Serhii Maliuk",
             "decimal_price": 1.645,
             "american_price": -155
           }
@@ -596,28 +702,81 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "4e585840835634fefd3fa7b6d3d820aa",
+      "source_event_id": "8613d01d3fa2338a77466b8ac5b41021",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:30:00Z",
-      "commence_time_mountain": "2026-12-24T12:30:00-07:00",
-      "home_team": "Erik Mares",
-      "away_team": "Josef Medek",
+      "commence_time_utc": "2026-12-25T07:05:00Z",
+      "commence_time_mountain": "2026-12-25T00:05:00-07:00",
+      "home_team": "Fedir Chashchin",
+      "away_team": "Andrii Lifanov",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Erik Mares",
+              "outcome_name": "Fedir Chashchin",
+              "decimal_price": 2.6,
+              "american_price": 160
+            },
+            {
+              "outcome_name": "Andrii Lifanov",
+              "decimal_price": 1.435,
+              "american_price": -230
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Fedir Chashchin",
+            "decimal_price": 2.6,
+            "american_price": 160
+          },
+          {
+            "outcome_name": "Andrii Lifanov",
+            "decimal_price": 1.435,
+            "american_price": -230
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "bdfd47d746406890a9d2695ea7744ea5",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:55:00Z",
+      "commence_time_mountain": "2026-12-25T00:55:00-07:00",
+      "home_team": "Jachym Zacharda",
+      "away_team": "David Bochnak",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Jachym Zacharda",
               "decimal_price": 2.35,
               "american_price": 135
             },
             {
-              "outcome_name": "Josef Medek",
+              "outcome_name": "David Bochnak",
               "decimal_price": 1.526,
               "american_price": -190
             }
@@ -634,12 +793,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Erik Mares",
+            "outcome_name": "Jachym Zacharda",
             "decimal_price": 2.35,
             "american_price": 135
           },
           {
-            "outcome_name": "Josef Medek",
+            "outcome_name": "David Bochnak",
             "decimal_price": 1.526,
             "american_price": -190
           }
@@ -649,28 +808,187 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "b4fa00a66ae600f1057c8718ac741cd5",
+      "source_event_id": "95e83302f6c3dee58c3878be065955fe",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:30:00Z",
-      "commence_time_mountain": "2026-12-24T14:30:00-07:00",
-      "home_team": "Filip Zurek",
-      "away_team": "Daniel Priesol",
+      "commence_time_utc": "2026-12-25T08:55:00Z",
+      "commence_time_mountain": "2026-12-25T01:55:00-07:00",
+      "home_team": "Jachym Zacharda",
+      "away_team": "Petr Dvorak",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Filip Zurek",
+              "outcome_name": "Jachym Zacharda",
+              "decimal_price": 2.0,
+              "american_price": 100
+            },
+            {
+              "outcome_name": "Petr Dvorak",
+              "decimal_price": 1.714,
+              "american_price": -140
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Jachym Zacharda",
+            "decimal_price": 2.0,
+            "american_price": 100
+          },
+          {
+            "outcome_name": "Petr Dvorak",
+            "decimal_price": 1.714,
+            "american_price": -140
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "b53c983d47ca6c3391c3e35190d4b490",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:00:00Z",
+      "commence_time_mountain": "2026-12-25T01:00:00-07:00",
+      "home_team": "Jakub Hradecky",
+      "away_team": "Jakub Stolfa",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Jakub Hradecky",
+              "decimal_price": 2.0,
+              "american_price": 100
+            },
+            {
+              "outcome_name": "Jakub Stolfa",
+              "decimal_price": 1.714,
+              "american_price": -140
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Jakub Hradecky",
+            "decimal_price": 2.0,
+            "american_price": 100
+          },
+          {
+            "outcome_name": "Jakub Stolfa",
+            "decimal_price": 1.714,
+            "american_price": -140
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "53734f7aad15da45a08a9bf1442621d9",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:30:00Z",
+      "commence_time_mountain": "2026-12-25T01:30:00-07:00",
+      "home_team": "Jakub Levicky",
+      "away_team": "Lukas Velicka",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Jakub Levicky",
+              "decimal_price": 1.833,
+              "american_price": -120
+            },
+            {
+              "outcome_name": "Lukas Velicka",
+              "decimal_price": 1.833,
+              "american_price": -120
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Jakub Levicky",
+            "decimal_price": 1.833,
+            "american_price": -120
+          },
+          {
+            "outcome_name": "Lukas Velicka",
+            "decimal_price": 1.833,
+            "american_price": -120
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "4f6f1c87258f16c1037a8f5744a64052",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:30:00Z",
+      "commence_time_mountain": "2026-12-25T00:30:00-07:00",
+      "home_team": "Jakub Stolfa",
+      "away_team": "Ales Bayer",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Jakub Stolfa",
               "decimal_price": 1.588,
               "american_price": -170
             },
             {
-              "outcome_name": "Daniel Priesol",
+              "outcome_name": "Ales Bayer",
               "decimal_price": 2.2,
               "american_price": 120
             }
@@ -687,12 +1005,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Filip Zurek",
+            "outcome_name": "Jakub Stolfa",
             "decimal_price": 1.588,
             "american_price": -170
           },
           {
-            "outcome_name": "Daniel Priesol",
+            "outcome_name": "Ales Bayer",
             "decimal_price": 2.2,
             "american_price": 120
           }
@@ -702,30 +1020,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "059e9d7b650bf7af7ac0c04410f0967d",
+      "source_event_id": "574b86a0c73c079051ea84514eca91ac",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:30:00Z",
-      "commence_time_mountain": "2026-12-24T14:30:00-07:00",
-      "home_team": "Ivan Kozachuk",
-      "away_team": "Nazarii Kovalchuk",
+      "commence_time_utc": "2026-12-25T08:00:00Z",
+      "commence_time_mountain": "2026-12-25T01:00:00-07:00",
+      "home_team": "Jan Kanera",
+      "away_team": "Lukas Jindrak",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Ivan Kozachuk",
-              "decimal_price": 2.95,
-              "american_price": 195
+              "outcome_name": "Jan Kanera",
+              "decimal_price": 3.1,
+              "american_price": 210
             },
             {
-              "outcome_name": "Nazarii Kovalchuk",
-              "decimal_price": 1.345,
-              "american_price": -290
+              "outcome_name": "Lukas Jindrak",
+              "decimal_price": 1.317,
+              "american_price": -315
             }
           ]
         }
@@ -740,14 +1058,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Ivan Kozachuk",
-            "decimal_price": 2.95,
-            "american_price": 195
+            "outcome_name": "Jan Kanera",
+            "decimal_price": 3.1,
+            "american_price": 210
           },
           {
-            "outcome_name": "Nazarii Kovalchuk",
-            "decimal_price": 1.345,
-            "american_price": -290
+            "outcome_name": "Lukas Jindrak",
+            "decimal_price": 1.317,
+            "american_price": -315
           }
         ]
       },
@@ -755,136 +1073,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "84202dc571ee2b23433530fca964d32d",
+      "source_event_id": "a6462a4bb619792225eb9d72b1767c42",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:35:00Z",
-      "commence_time_mountain": "2026-12-24T12:35:00-07:00",
-      "home_team": "Ivan Yelfimov",
-      "away_team": "Viktor Sharpai",
+      "commence_time_utc": "2026-12-25T08:30:00Z",
+      "commence_time_mountain": "2026-12-25T01:30:00-07:00",
+      "home_team": "Jiri Nesnera",
+      "away_team": "Martin Huk",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Ivan Yelfimov",
-              "decimal_price": 1.909,
-              "american_price": -110
-            },
-            {
-              "outcome_name": "Viktor Sharpai",
-              "decimal_price": 1.769,
-              "american_price": -130
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Ivan Yelfimov",
-            "decimal_price": 1.909,
-            "american_price": -110
-          },
-          {
-            "outcome_name": "Viktor Sharpai",
-            "decimal_price": 1.769,
-            "american_price": -130
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "40fd81db06d91a7abea16fbc42c95cc2",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:30:00Z",
-      "commence_time_mountain": "2026-12-24T14:30:00-07:00",
-      "home_team": "Jan Cernik",
-      "away_team": "Josef Medek",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Jan Cernik",
-              "decimal_price": 2.1,
-              "american_price": 110
-            },
-            {
-              "outcome_name": "Josef Medek",
-              "decimal_price": 1.645,
-              "american_price": -155
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Jan Cernik",
-            "decimal_price": 2.1,
-            "american_price": 110
-          },
-          {
-            "outcome_name": "Josef Medek",
-            "decimal_price": 1.645,
-            "american_price": -155
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "76156f9b6bf7c4d5490b18bce0173047",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:00:00Z",
-      "commence_time_mountain": "2026-12-24T14:00:00-07:00",
-      "home_team": "Jan Zajicek",
-      "away_team": "Erik Mares",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Jan Zajicek",
-              "decimal_price": 2.45,
-              "american_price": 145
-            },
-            {
-              "outcome_name": "Erik Mares",
+              "outcome_name": "Jiri Nesnera",
               "decimal_price": 1.488,
               "american_price": -205
+            },
+            {
+              "outcome_name": "Martin Huk",
+              "decimal_price": 2.45,
+              "american_price": 145
             }
           ]
         }
@@ -899,67 +1111,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Jan Zajicek",
-            "decimal_price": 2.45,
-            "american_price": 145
-          },
-          {
-            "outcome_name": "Erik Mares",
+            "outcome_name": "Jiri Nesnera",
             "decimal_price": 1.488,
             "american_price": -205
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "b74110223604ad84f98914f7e028a1b3",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:00:00Z",
-      "commence_time_mountain": "2026-12-24T12:00:00-07:00",
-      "home_team": "Jan Zajicek",
-      "away_team": "Jan Cernik",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Jan Zajicek",
-              "decimal_price": 1.435,
-              "american_price": -230
-            },
-            {
-              "outcome_name": "Jan Cernik",
-              "decimal_price": 2.6,
-              "american_price": 160
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Jan Zajicek",
-            "decimal_price": 1.435,
-            "american_price": -230
           },
           {
-            "outcome_name": "Jan Cernik",
-            "decimal_price": 2.6,
-            "american_price": 160
+            "outcome_name": "Martin Huk",
+            "decimal_price": 2.45,
+            "american_price": 145
           }
         ]
       },
@@ -967,189 +1126,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "e94218ef9508070eeddfca88294b7257",
+      "source_event_id": "41b5eeb8b3b5bbd7a823a08280599342",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:30:00Z",
-      "commence_time_mountain": "2026-12-24T14:30:00-07:00",
-      "home_team": "Jiri Zuzanek",
-      "away_team": "Michal Vondrak",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Jiri Zuzanek",
-              "decimal_price": 1.769,
-              "american_price": -130
-            },
-            {
-              "outcome_name": "Michal Vondrak",
-              "decimal_price": 1.909,
-              "american_price": -110
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Jiri Zuzanek",
-            "decimal_price": 1.769,
-            "american_price": -130
-          },
-          {
-            "outcome_name": "Michal Vondrak",
-            "decimal_price": 1.909,
-            "american_price": -110
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "0389c78378c7af60640bd864afac54ee",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:00:00Z",
-      "commence_time_mountain": "2026-12-24T13:00:00-07:00",
-      "home_team": "Jiri Zuzanek",
-      "away_team": "Richard Krejci",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Jiri Zuzanek",
-              "decimal_price": 1.392,
-              "american_price": -255
-            },
-            {
-              "outcome_name": "Richard Krejci",
-              "decimal_price": 2.75,
-              "american_price": 175
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Jiri Zuzanek",
-            "decimal_price": 1.392,
-            "american_price": -255
-          },
-          {
-            "outcome_name": "Richard Krejci",
-            "decimal_price": 2.75,
-            "american_price": 175
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "253202308be188b497b0abcf9de2c271",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:30:00Z",
-      "commence_time_mountain": "2026-12-24T13:30:00-07:00",
-      "home_team": "Josef Medek",
-      "away_team": "Jan Zajicek",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Josef Medek",
-              "decimal_price": 1.556,
-              "american_price": -180
-            },
-            {
-              "outcome_name": "Jan Zajicek",
-              "decimal_price": 2.25,
-              "american_price": 125
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Josef Medek",
-            "decimal_price": 1.556,
-            "american_price": -180
-          },
-          {
-            "outcome_name": "Jan Zajicek",
-            "decimal_price": 2.25,
-            "american_price": 125
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "d350c4938996ee1bac1ad2fc48a76188",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:25:00Z",
-      "commence_time_mountain": "2026-12-24T12:25:00-07:00",
+      "commence_time_utc": "2026-12-25T07:55:00Z",
+      "commence_time_mountain": "2026-12-25T00:55:00-07:00",
       "home_team": "Kostiantyn Hrynenko",
-      "away_team": "Serhii Khandetskyi",
+      "away_team": "Yaroslav Stepanchuk",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
               "outcome_name": "Kostiantyn Hrynenko",
-              "decimal_price": 1.435,
-              "american_price": -230
+              "decimal_price": 1.19,
+              "american_price": -526
             },
             {
-              "outcome_name": "Serhii Khandetskyi",
-              "decimal_price": 2.6,
-              "american_price": 160
+              "outcome_name": "Yaroslav Stepanchuk",
+              "decimal_price": 4.25,
+              "american_price": 325
             }
           ]
         }
@@ -1165,13 +1165,13 @@
         "outcomes": [
           {
             "outcome_name": "Kostiantyn Hrynenko",
-            "decimal_price": 1.435,
-            "american_price": -230
+            "decimal_price": 1.19,
+            "american_price": -526
           },
           {
-            "outcome_name": "Serhii Khandetskyi",
-            "decimal_price": 2.6,
-            "american_price": 160
+            "outcome_name": "Yaroslav Stepanchuk",
+            "decimal_price": 4.25,
+            "american_price": 325
           }
         ]
       },
@@ -1179,30 +1179,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "b137361219c20d168a2d402d65a056b4",
+      "source_event_id": "09ad9ba75812d639b2efd8c559dbeaf1",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:30:00Z",
-      "commence_time_mountain": "2026-12-24T12:30:00-07:00",
-      "home_team": "Lukas Martinak",
-      "away_team": "Petr Hejl Jnr",
+      "commence_time_utc": "2026-12-25T07:30:00Z",
+      "commence_time_mountain": "2026-12-25T00:30:00-07:00",
+      "home_team": "Lukas Jindrak",
+      "away_team": "Jiri Nesnera",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Lukas Martinak",
-              "decimal_price": 1.345,
-              "american_price": -290
+              "outcome_name": "Lukas Jindrak",
+              "decimal_price": 1.909,
+              "american_price": -110
             },
             {
-              "outcome_name": "Petr Hejl Jnr",
-              "decimal_price": 2.95,
-              "american_price": 195
+              "outcome_name": "Jiri Nesnera",
+              "decimal_price": 1.769,
+              "american_price": -130
             }
           ]
         }
@@ -1217,14 +1217,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Lukas Martinak",
-            "decimal_price": 1.345,
-            "american_price": -290
+            "outcome_name": "Lukas Jindrak",
+            "decimal_price": 1.909,
+            "american_price": -110
           },
           {
-            "outcome_name": "Petr Hejl Jnr",
-            "decimal_price": 2.95,
-            "american_price": 195
+            "outcome_name": "Jiri Nesnera",
+            "decimal_price": 1.769,
+            "american_price": -130
           }
         ]
       },
@@ -1232,28 +1232,293 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "b72afb3aa38b99e5762cb1d37fccc65e",
+      "source_event_id": "d5f9c3e7cd29ca5a83c45238fae28280",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:35:00Z",
-      "commence_time_mountain": "2026-12-24T12:35:00-07:00",
-      "home_team": "Maksym Mrykh",
-      "away_team": "Vsevolod Lytvyn",
+      "commence_time_utc": "2026-12-25T07:00:00Z",
+      "commence_time_mountain": "2026-12-25T00:00:00-07:00",
+      "home_team": "Lukas Velicka",
+      "away_team": "Marek Blejchar",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Maksym Mrykh",
+              "outcome_name": "Lukas Velicka",
+              "decimal_price": 1.833,
+              "american_price": -120
+            },
+            {
+              "outcome_name": "Marek Blejchar",
+              "decimal_price": 1.833,
+              "american_price": -120
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Lukas Velicka",
+            "decimal_price": 1.833,
+            "american_price": -120
+          },
+          {
+            "outcome_name": "Marek Blejchar",
+            "decimal_price": 1.833,
+            "american_price": -120
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "55c44ed5cc6e83955e3b9c80fa0ee065",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T09:00:00Z",
+      "commence_time_mountain": "2026-12-25T02:00:00-07:00",
+      "home_team": "Lukas Velicka",
+      "away_team": "Samuel Byrtus",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Lukas Velicka",
+              "decimal_price": 1.909,
+              "american_price": -110
+            },
+            {
+              "outcome_name": "Samuel Byrtus",
+              "decimal_price": 1.769,
+              "american_price": -130
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Lukas Velicka",
+            "decimal_price": 1.909,
+            "american_price": -110
+          },
+          {
+            "outcome_name": "Samuel Byrtus",
+            "decimal_price": 1.769,
+            "american_price": -130
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "92be3036e59c133024ec8718347b311c",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:20:00Z",
+      "commence_time_mountain": "2026-12-25T01:20:00-07:00",
+      "home_team": "Maksym Stetsenko",
+      "away_team": "Mykhailo Khalenko",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Maksym Stetsenko",
+              "decimal_price": 2.0,
+              "american_price": 100
+            },
+            {
+              "outcome_name": "Mykhailo Khalenko",
+              "decimal_price": 1.714,
+              "american_price": -140
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Maksym Stetsenko",
+            "decimal_price": 2.0,
+            "american_price": 100
+          },
+          {
+            "outcome_name": "Mykhailo Khalenko",
+            "decimal_price": 1.714,
+            "american_price": -140
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "1857802322ae7df3e6a10fcbd6921ef5",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:00:00Z",
+      "commence_time_mountain": "2026-12-25T01:00:00-07:00",
+      "home_team": "Marek Blejchar",
+      "away_team": "Samuel Byrtus",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Marek Blejchar",
+              "decimal_price": 2.1,
+              "american_price": 110
+            },
+            {
+              "outcome_name": "Samuel Byrtus",
+              "decimal_price": 1.645,
+              "american_price": -155
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Marek Blejchar",
+            "decimal_price": 2.1,
+            "american_price": 110
+          },
+          {
+            "outcome_name": "Samuel Byrtus",
+            "decimal_price": 1.645,
+            "american_price": -155
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "8c1a1611dc21e37642303861d65b22e8",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:00:00Z",
+      "commence_time_mountain": "2026-12-25T00:00:00-07:00",
+      "home_team": "Martin Huk",
+      "away_team": "Jan Kanera",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Martin Huk",
+              "decimal_price": 2.0,
+              "american_price": 100
+            },
+            {
+              "outcome_name": "Jan Kanera",
+              "decimal_price": 1.714,
+              "american_price": -140
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Martin Huk",
+            "decimal_price": 2.0,
+            "american_price": 100
+          },
+          {
+            "outcome_name": "Jan Kanera",
+            "decimal_price": 1.714,
+            "american_price": -140
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "19f89633190d6f25be8d2dbc221b9c2c",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:30:00Z",
+      "commence_time_mountain": "2026-12-25T01:30:00-07:00",
+      "home_team": "Martin Sochor",
+      "away_team": "Tomas Regner",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Martin Sochor",
               "decimal_price": 1.488,
               "american_price": -205
             },
             {
-              "outcome_name": "Vsevolod Lytvyn",
+              "outcome_name": "Tomas Regner",
               "decimal_price": 2.45,
               "american_price": 145
             }
@@ -1270,12 +1535,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Maksym Mrykh",
+            "outcome_name": "Martin Sochor",
             "decimal_price": 1.488,
             "american_price": -205
           },
           {
-            "outcome_name": "Vsevolod Lytvyn",
+            "outcome_name": "Tomas Regner",
             "decimal_price": 2.45,
             "american_price": 145
           }
@@ -1285,240 +1550,28 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "0683a0570673d3cba3b79d9538b27489",
+      "source_event_id": "52c3c1ced49689cbb72cec85e36dd38c",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:30:00Z",
-      "commence_time_mountain": "2026-12-24T12:30:00-07:00",
-      "home_team": "Martin Sychra",
-      "away_team": "Vitek Dvorak",
+      "commence_time_utc": "2026-12-25T08:30:00Z",
+      "commence_time_mountain": "2026-12-25T01:30:00-07:00",
+      "home_team": "Michal Vavrecka",
+      "away_team": "Pavel Wawrosz",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Martin Sychra",
-              "decimal_price": 1.588,
-              "american_price": -170
-            },
-            {
-              "outcome_name": "Vitek Dvorak",
-              "decimal_price": 2.2,
-              "american_price": 120
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Martin Sychra",
-            "decimal_price": 1.588,
-            "american_price": -170
-          },
-          {
-            "outcome_name": "Vitek Dvorak",
-            "decimal_price": 2.2,
-            "american_price": 120
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "e411b62d608eb73727d5a22d7f55c106",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:00:00Z",
-      "commence_time_mountain": "2026-12-24T13:00:00-07:00",
-      "home_team": "Michal Regner",
-      "away_team": "Martin Sychra",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Michal Regner",
-              "decimal_price": 1.769,
-              "american_price": -130
-            },
-            {
-              "outcome_name": "Martin Sychra",
-              "decimal_price": 1.909,
-              "american_price": -110
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Michal Regner",
-            "decimal_price": 1.769,
-            "american_price": -130
-          },
-          {
-            "outcome_name": "Martin Sychra",
-            "decimal_price": 1.909,
-            "american_price": -110
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "d46fe9f9eef1b838a885f1884ee8e5df",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:30:00Z",
-      "commence_time_mountain": "2026-12-24T14:30:00-07:00",
-      "home_team": "Michal Regner",
-      "away_team": "Vitek Dvorak",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Michal Regner",
-              "decimal_price": 1.556,
-              "american_price": -180
-            },
-            {
-              "outcome_name": "Vitek Dvorak",
-              "decimal_price": 2.25,
-              "american_price": 125
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Michal Regner",
-            "decimal_price": 1.556,
-            "american_price": -180
-          },
-          {
-            "outcome_name": "Vitek Dvorak",
-            "decimal_price": 2.25,
-            "american_price": 125
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "6b208b3a6c13b78d511fcb1341ac3afe",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:30:00Z",
-      "commence_time_mountain": "2026-12-24T13:30:00-07:00",
-      "home_team": "Michal Vondrak",
-      "away_team": "Patrik Pycha",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Michal Vondrak",
-              "decimal_price": 1.833,
-              "american_price": -120
-            },
-            {
-              "outcome_name": "Patrik Pycha",
-              "decimal_price": 1.833,
-              "american_price": -120
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Michal Vondrak",
-            "decimal_price": 1.833,
-            "american_price": -120
-          },
-          {
-            "outcome_name": "Patrik Pycha",
-            "decimal_price": 1.833,
-            "american_price": -120
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "b4fbfbecbb4f5f6dd5cc70d5de60bd68",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T22:05:00Z",
-      "commence_time_mountain": "2026-12-24T15:05:00-07:00",
-      "home_team": "Mykola Polysynskyi",
-      "away_team": "Andrii Peretiatko",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Mykola Polysynskyi",
+              "outcome_name": "Michal Vavrecka",
               "decimal_price": 1.714,
               "american_price": -140
             },
             {
-              "outcome_name": "Andrii Peretiatko",
+              "outcome_name": "Pavel Wawrosz",
               "decimal_price": 2.0,
               "american_price": 100
             }
@@ -1535,12 +1588,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Mykola Polysynskyi",
+            "outcome_name": "Michal Vavrecka",
             "decimal_price": 1.714,
             "american_price": -140
           },
           {
-            "outcome_name": "Andrii Peretiatko",
+            "outcome_name": "Pavel Wawrosz",
             "decimal_price": 2.0,
             "american_price": 100
           }
@@ -1550,30 +1603,242 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "b6fc1be66171a8993b1186cc2123954e",
+      "source_event_id": "9c39fe29049676070b9fb04bc855879f",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T18:35:00Z",
-      "commence_time_mountain": "2026-12-24T11:35:00-07:00",
+      "commence_time_utc": "2026-12-25T08:00:00Z",
+      "commence_time_mountain": "2026-12-25T01:00:00-07:00",
+      "home_team": "Milan Kolar",
+      "away_team": "David Horak",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Milan Kolar",
+              "decimal_price": 1.714,
+              "american_price": -140
+            },
+            {
+              "outcome_name": "David Horak",
+              "decimal_price": 2.0,
+              "american_price": 100
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Milan Kolar",
+            "decimal_price": 1.714,
+            "american_price": -140
+          },
+          {
+            "outcome_name": "David Horak",
+            "decimal_price": 2.0,
+            "american_price": 100
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "b22edac2b237a41a890c286e5096b01d",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:25:00Z",
+      "commence_time_mountain": "2026-12-25T01:25:00-07:00",
+      "home_team": "Mykhailo Senyk",
+      "away_team": "Yuriy Shcherbak",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Mykhailo Senyk",
+              "decimal_price": 6.0,
+              "american_price": 500
+            },
+            {
+              "outcome_name": "Yuriy Shcherbak",
+              "decimal_price": 1.1,
+              "american_price": -1000
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Mykhailo Senyk",
+            "decimal_price": 6.0,
+            "american_price": 500
+          },
+          {
+            "outcome_name": "Yuriy Shcherbak",
+            "decimal_price": 1.1,
+            "american_price": -1000
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "b26630ce471e72f44b8844c70d5feb74",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:30:00Z",
+      "commence_time_mountain": "2026-12-25T00:30:00-07:00",
+      "home_team": "Oleh Kurylenko",
+      "away_team": "Serhii Miroshnychenko",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Oleh Kurylenko",
+              "decimal_price": 1.143,
+              "american_price": -699
+            },
+            {
+              "outcome_name": "Serhii Miroshnychenko",
+              "decimal_price": 5.0,
+              "american_price": 400
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Oleh Kurylenko",
+            "decimal_price": 1.143,
+            "american_price": -699
+          },
+          {
+            "outcome_name": "Serhii Miroshnychenko",
+            "decimal_price": 5.0,
+            "american_price": 400
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "b09f8db3b9746f64202039fcdc50e1fb",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:25:00Z",
+      "commence_time_mountain": "2026-12-25T00:25:00-07:00",
+      "home_team": "Oleksandr Melashenko",
+      "away_team": "Danylo Us",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Oleksandr Melashenko",
+              "decimal_price": 1.143,
+              "american_price": -699
+            },
+            {
+              "outcome_name": "Danylo Us",
+              "decimal_price": 5.0,
+              "american_price": 400
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Oleksandr Melashenko",
+            "decimal_price": 1.143,
+            "american_price": -699
+          },
+          {
+            "outcome_name": "Danylo Us",
+            "decimal_price": 5.0,
+            "american_price": 400
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "082f2e0c573dc45c7fd8e5aa27fe132b",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T06:35:00Z",
+      "commence_time_mountain": "2026-12-24T23:35:00-07:00",
       "home_team": "Oleksandr Pohonov",
       "away_team": "Avraham Nazrin",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
               "outcome_name": "Oleksandr Pohonov",
-              "decimal_price": 1.435,
-              "american_price": -230
+              "decimal_price": 1.317,
+              "american_price": -315
             },
             {
               "outcome_name": "Avraham Nazrin",
-              "decimal_price": 2.6,
-              "american_price": 160
+              "decimal_price": 3.1,
+              "american_price": 210
             }
           ]
         }
@@ -1589,13 +1854,13 @@
         "outcomes": [
           {
             "outcome_name": "Oleksandr Pohonov",
-            "decimal_price": 1.435,
-            "american_price": -230
+            "decimal_price": 1.317,
+            "american_price": -315
           },
           {
             "outcome_name": "Avraham Nazrin",
-            "decimal_price": 2.6,
-            "american_price": 160
+            "decimal_price": 3.1,
+            "american_price": 210
           }
         ]
       },
@@ -1603,399 +1868,28 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "61ba00b802eb0e50823c6580b134e70d",
+      "source_event_id": "aa9852f282131c2a0304cea5bb2dc577",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:05:00Z",
-      "commence_time_mountain": "2026-12-24T12:05:00-07:00",
-      "home_team": "Oleksandr Strutinskiy",
-      "away_team": "Volodymyr Savoliuk",
+      "commence_time_utc": "2026-12-25T08:35:00Z",
+      "commence_time_mountain": "2026-12-25T01:35:00-07:00",
+      "home_team": "Oleksii Korobov",
+      "away_team": "Fedir Chashchin",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Oleksandr Strutinskiy",
-              "decimal_price": 1.909,
-              "american_price": -110
-            },
-            {
-              "outcome_name": "Volodymyr Savoliuk",
-              "decimal_price": 1.769,
-              "american_price": -130
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Oleksandr Strutinskiy",
-            "decimal_price": 1.909,
-            "american_price": -110
-          },
-          {
-            "outcome_name": "Volodymyr Savoliuk",
-            "decimal_price": 1.769,
-            "american_price": -130
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "62a3075ca3cf29ffb253f5f40bc89660",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:05:00Z",
-      "commence_time_mountain": "2026-12-24T13:05:00-07:00",
-      "home_team": "Oleksii Rodin",
-      "away_team": "Oleksandr Pohonov",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Oleksii Rodin",
-              "decimal_price": 2.6,
-              "american_price": 160
-            },
-            {
-              "outcome_name": "Oleksandr Pohonov",
-              "decimal_price": 1.435,
-              "american_price": -230
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Oleksii Rodin",
-            "decimal_price": 2.6,
-            "american_price": 160
-          },
-          {
-            "outcome_name": "Oleksandr Pohonov",
-            "decimal_price": 1.435,
-            "american_price": -230
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "c0b6c31d86f59b4cce7a11ad171b67c3",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:00:00Z",
-      "commence_time_mountain": "2026-12-24T12:00:00-07:00",
-      "home_team": "Patrik Pycha",
-      "away_team": "Jiri Zuzanek",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Patrik Pycha",
-              "decimal_price": 2.75,
-              "american_price": 175
-            },
-            {
-              "outcome_name": "Jiri Zuzanek",
-              "decimal_price": 1.392,
-              "american_price": -255
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Patrik Pycha",
-            "decimal_price": 2.75,
-            "american_price": 175
-          },
-          {
-            "outcome_name": "Jiri Zuzanek",
-            "decimal_price": 1.392,
-            "american_price": -255
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "6054eca3cb2343d67f52ec63145121c9",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:00:00Z",
-      "commence_time_mountain": "2026-12-24T14:00:00-07:00",
-      "home_team": "Patrik Pycha",
-      "away_team": "Richard Krejci",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Patrik Pycha",
-              "decimal_price": 1.833,
-              "american_price": -120
-            },
-            {
-              "outcome_name": "Richard Krejci",
-              "decimal_price": 1.833,
-              "american_price": -120
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Patrik Pycha",
-            "decimal_price": 1.833,
-            "american_price": -120
-          },
-          {
-            "outcome_name": "Richard Krejci",
-            "decimal_price": 1.833,
-            "american_price": -120
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "8afaf2fb7aa4aac4af972cabc6c6d41d",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:30:00Z",
-      "commence_time_mountain": "2026-12-24T13:30:00-07:00",
-      "home_team": "Petr Hejl Jnr",
-      "away_team": "Daniel Langer",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Petr Hejl Jnr",
-              "decimal_price": 2.35,
-              "american_price": 135
-            },
-            {
-              "outcome_name": "Daniel Langer",
-              "decimal_price": 1.526,
-              "american_price": -190
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Petr Hejl Jnr",
-            "decimal_price": 2.35,
-            "american_price": 135
-          },
-          {
-            "outcome_name": "Daniel Langer",
-            "decimal_price": 1.526,
-            "american_price": -190
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "f9c103eff895bf47914ea1b34c84e47e",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:30:00Z",
-      "commence_time_mountain": "2026-12-24T12:30:00-07:00",
-      "home_team": "Richard Krejci",
-      "away_team": "Michal Vondrak",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Richard Krejci",
-              "decimal_price": 2.0,
-              "american_price": 100
-            },
-            {
-              "outcome_name": "Michal Vondrak",
-              "decimal_price": 1.714,
-              "american_price": -140
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Richard Krejci",
-            "decimal_price": 2.0,
-            "american_price": 100
-          },
-          {
-            "outcome_name": "Michal Vondrak",
-            "decimal_price": 1.714,
-            "american_price": -140
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "555950285de4a806656b2c9a2dee8668",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:30:00Z",
-      "commence_time_mountain": "2026-12-24T12:30:00-07:00",
-      "home_team": "Roman Guliak",
-      "away_team": "Daniel Priesol",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Roman Guliak",
-              "decimal_price": 1.278,
-              "american_price": -360
-            },
-            {
-              "outcome_name": "Daniel Priesol",
-              "decimal_price": 3.35,
-              "american_price": 235
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Roman Guliak",
-            "decimal_price": 1.278,
-            "american_price": -360
-          },
-          {
-            "outcome_name": "Daniel Priesol",
-            "decimal_price": 3.35,
-            "american_price": 235
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "0b1d04a412f96df6202862aaa4801958",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:25:00Z",
-      "commence_time_mountain": "2026-12-24T14:25:00-07:00",
-      "home_team": "Serhii Khandetskyi",
-      "away_team": "Oleksandr Melashenko",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Serhii Khandetskyi",
+              "outcome_name": "Oleksii Korobov",
               "decimal_price": 2.45,
               "american_price": 145
             },
             {
-              "outcome_name": "Oleksandr Melashenko",
+              "outcome_name": "Fedir Chashchin",
               "decimal_price": 1.488,
               "american_price": -205
             }
@@ -2012,12 +1906,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Serhii Khandetskyi",
+            "outcome_name": "Oleksii Korobov",
             "decimal_price": 2.45,
             "american_price": 145
           },
           {
-            "outcome_name": "Oleksandr Melashenko",
+            "outcome_name": "Fedir Chashchin",
             "decimal_price": 1.488,
             "american_price": -205
           }
@@ -2027,81 +1921,28 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "bcd2e8d7415a51d178cdff7106a24ccf",
+      "source_event_id": "45df941fe32254bc41018fd3a0b39f66",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:00:00Z",
-      "commence_time_mountain": "2026-12-24T14:00:00-07:00",
-      "home_team": "Serhii Rak",
-      "away_team": "Vadym Nechyporuk",
+      "commence_time_utc": "2026-12-25T07:00:00Z",
+      "commence_time_mountain": "2026-12-25T00:00:00-07:00",
+      "home_team": "Olha Kolbasenko",
+      "away_team": "Mariia Vasylieva",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Serhii Rak",
-              "decimal_price": 1.833,
-              "american_price": -120
-            },
-            {
-              "outcome_name": "Vadym Nechyporuk",
-              "decimal_price": 1.833,
-              "american_price": -120
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Serhii Rak",
-            "decimal_price": 1.833,
-            "american_price": -120
-          },
-          {
-            "outcome_name": "Vadym Nechyporuk",
-            "decimal_price": 1.833,
-            "american_price": -120
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "b0d88c62a02bda55083c4f7edaa2f453",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:00:00Z",
-      "commence_time_mountain": "2026-12-24T12:00:00-07:00",
-      "home_team": "Tomas Milkov",
-      "away_team": "Filip Zurek",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Tomas Milkov",
+              "outcome_name": "Olha Kolbasenko",
               "decimal_price": 1.345,
               "american_price": -290
             },
             {
-              "outcome_name": "Filip Zurek",
+              "outcome_name": "Mariia Vasylieva",
               "decimal_price": 2.95,
               "american_price": 195
             }
@@ -2118,12 +1959,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Tomas Milkov",
+            "outcome_name": "Olha Kolbasenko",
             "decimal_price": 1.345,
             "american_price": -290
           },
           {
-            "outcome_name": "Filip Zurek",
+            "outcome_name": "Mariia Vasylieva",
             "decimal_price": 2.95,
             "american_price": 195
           }
@@ -2133,30 +1974,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "70e222aea0239683b43690cef5cb6677",
+      "source_event_id": "faa8e30e638f2f7fbe1af11237d5acee",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:00:00Z",
-      "commence_time_mountain": "2026-12-24T14:00:00-07:00",
-      "home_team": "Tomas Milkov",
-      "away_team": "Roman Guliak",
+      "commence_time_utc": "2026-12-25T08:30:00Z",
+      "commence_time_mountain": "2026-12-25T01:30:00-07:00",
+      "home_team": "Olha Kolbasenko",
+      "away_team": "Olha Melnyk",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Tomas Milkov",
-              "decimal_price": 1.833,
-              "american_price": -120
+              "outcome_name": "Olha Kolbasenko",
+              "decimal_price": 1.435,
+              "american_price": -230
             },
             {
-              "outcome_name": "Roman Guliak",
-              "decimal_price": 1.833,
-              "american_price": -120
+              "outcome_name": "Olha Melnyk",
+              "decimal_price": 2.6,
+              "american_price": 160
             }
           ]
         }
@@ -2171,14 +2012,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Tomas Milkov",
-            "decimal_price": 1.833,
-            "american_price": -120
+            "outcome_name": "Olha Kolbasenko",
+            "decimal_price": 1.435,
+            "american_price": -230
           },
           {
-            "outcome_name": "Roman Guliak",
-            "decimal_price": 1.833,
-            "american_price": -120
+            "outcome_name": "Olha Melnyk",
+            "decimal_price": 2.6,
+            "american_price": 160
           }
         ]
       },
@@ -2186,28 +2027,28 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "53217ebb224c757bcab94bdd16e0c8bf",
+      "source_event_id": "153390774140108ed1e957908c9f1ca4",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T22:25:00Z",
-      "commence_time_mountain": "2026-12-24T15:25:00-07:00",
-      "home_team": "Tymur Ponomarenko",
-      "away_team": "Roman Hnoievoi",
+      "commence_time_utc": "2026-12-25T07:00:00Z",
+      "commence_time_mountain": "2026-12-25T00:00:00-07:00",
+      "home_team": "Pavel Wawrosz",
+      "away_team": "Radovan Polasek",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Tymur Ponomarenko",
+              "outcome_name": "Pavel Wawrosz",
               "decimal_price": 2.25,
               "american_price": 125
             },
             {
-              "outcome_name": "Roman Hnoievoi",
+              "outcome_name": "Radovan Polasek",
               "decimal_price": 1.556,
               "american_price": -180
             }
@@ -2224,12 +2065,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Tymur Ponomarenko",
+            "outcome_name": "Pavel Wawrosz",
             "decimal_price": 2.25,
             "american_price": 125
           },
           {
-            "outcome_name": "Roman Hnoievoi",
+            "outcome_name": "Radovan Polasek",
             "decimal_price": 1.556,
             "american_price": -180
           }
@@ -2239,30 +2080,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "f607319b8051c947d41f168fdbdc0ac7",
+      "source_event_id": "c4c3b13f23a6d034ffded8d77f0fb402",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:35:00Z",
-      "commence_time_mountain": "2026-12-24T13:35:00-07:00",
-      "home_team": "Valentyn Chumak",
-      "away_team": "Andrii Lifanov",
+      "commence_time_utc": "2026-12-25T07:00:00Z",
+      "commence_time_mountain": "2026-12-25T00:00:00-07:00",
+      "home_team": "Petr Zmuda",
+      "away_team": "Jakub Hradecky",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Valentyn Chumak",
-              "decimal_price": 1.556,
-              "american_price": -180
+              "outcome_name": "Petr Zmuda",
+              "decimal_price": 2.0,
+              "american_price": 100
             },
             {
-              "outcome_name": "Andrii Lifanov",
-              "decimal_price": 2.25,
-              "american_price": 125
+              "outcome_name": "Jakub Hradecky",
+              "decimal_price": 1.714,
+              "american_price": -140
             }
           ]
         }
@@ -2277,14 +2118,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Valentyn Chumak",
-            "decimal_price": 1.556,
-            "american_price": -180
+            "outcome_name": "Petr Zmuda",
+            "decimal_price": 2.0,
+            "american_price": 100
           },
           {
-            "outcome_name": "Andrii Lifanov",
-            "decimal_price": 2.25,
-            "american_price": 125
+            "outcome_name": "Jakub Hradecky",
+            "decimal_price": 1.714,
+            "american_price": -140
           }
         ]
       },
@@ -2292,28 +2133,28 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "27231d8352552964a763c60b0ca980a5",
+      "source_event_id": "6ecd7cd17b5f6125ca31dac9ee69e57e",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T18:35:00Z",
-      "commence_time_mountain": "2026-12-24T11:35:00-07:00",
-      "home_team": "Viktor Sharpai",
-      "away_team": "Valentyn Chumak",
+      "commence_time_utc": "2026-12-25T08:00:00Z",
+      "commence_time_mountain": "2026-12-25T01:00:00-07:00",
+      "home_team": "Radovan Polasek",
+      "away_team": "Tadeas Zika",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Viktor Sharpai",
+              "outcome_name": "Radovan Polasek",
               "decimal_price": 1.769,
               "american_price": -130
             },
             {
-              "outcome_name": "Valentyn Chumak",
+              "outcome_name": "Tadeas Zika",
               "decimal_price": 1.909,
               "american_price": -110
             }
@@ -2330,12 +2171,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Viktor Sharpai",
+            "outcome_name": "Radovan Polasek",
             "decimal_price": 1.769,
             "american_price": -130
           },
           {
-            "outcome_name": "Valentyn Chumak",
+            "outcome_name": "Tadeas Zika",
             "decimal_price": 1.909,
             "american_price": -110
           }
@@ -2345,28 +2186,81 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "548e12533d5de9dff69fa8466919f938",
+      "source_event_id": "954ac66ca6e78feac56c97747c535329",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:00:00Z",
-      "commence_time_mountain": "2026-12-24T14:00:00-07:00",
-      "home_team": "Viktor Vejvoda",
-      "away_team": "Martin Sychra",
+      "commence_time_utc": "2026-12-25T07:30:00Z",
+      "commence_time_mountain": "2026-12-25T00:30:00-07:00",
+      "home_team": "Samuel Byrtus",
+      "away_team": "Jakub Levicky",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Viktor Vejvoda",
+              "outcome_name": "Samuel Byrtus",
+              "decimal_price": 1.556,
+              "american_price": -180
+            },
+            {
+              "outcome_name": "Jakub Levicky",
+              "decimal_price": 2.25,
+              "american_price": 125
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Samuel Byrtus",
+            "decimal_price": 1.556,
+            "american_price": -180
+          },
+          {
+            "outcome_name": "Jakub Levicky",
+            "decimal_price": 2.25,
+            "american_price": 125
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "11df184070da73128a3735dda1b03e03",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:25:00Z",
+      "commence_time_mountain": "2026-12-25T01:25:00-07:00",
+      "home_team": "Serhii Khandetskyi",
+      "away_team": "Danylo Us",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Serhii Khandetskyi",
               "decimal_price": 1.645,
               "american_price": -155
             },
             {
-              "outcome_name": "Martin Sychra",
+              "outcome_name": "Danylo Us",
               "decimal_price": 2.1,
               "american_price": 110
             }
@@ -2383,12 +2277,12 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Viktor Vejvoda",
+            "outcome_name": "Serhii Khandetskyi",
             "decimal_price": 1.645,
             "american_price": -155
           },
           {
-            "outcome_name": "Martin Sychra",
+            "outcome_name": "Danylo Us",
             "decimal_price": 2.1,
             "american_price": 110
           }
@@ -2398,30 +2292,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "864eebfb5a60b006bb273baa0d16e4f3",
+      "source_event_id": "05b7aa7e883d87612f71a4c16594a07d",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:55:00Z",
-      "commence_time_mountain": "2026-12-24T13:55:00-07:00",
-      "home_team": "Vitalii Kobets",
+      "commence_time_utc": "2026-12-25T06:55:00Z",
+      "commence_time_mountain": "2026-12-24T23:55:00-07:00",
+      "home_team": "Serhii Khandetskyi",
       "away_team": "Vadym Slabyshev",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Vitalii Kobets",
-              "decimal_price": 2.0,
-              "american_price": 100
+              "outcome_name": "Serhii Khandetskyi",
+              "decimal_price": 3.3,
+              "american_price": 230
             },
             {
               "outcome_name": "Vadym Slabyshev",
-              "decimal_price": 1.714,
-              "american_price": -140
+              "decimal_price": 1.286,
+              "american_price": -350
             }
           ]
         }
@@ -2436,14 +2330,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Vitalii Kobets",
-            "decimal_price": 2.0,
-            "american_price": 100
+            "outcome_name": "Serhii Khandetskyi",
+            "decimal_price": 3.3,
+            "american_price": 230
           },
           {
             "outcome_name": "Vadym Slabyshev",
-            "decimal_price": 1.714,
-            "american_price": -140
+            "decimal_price": 1.286,
+            "american_price": -350
           }
         ]
       },
@@ -2451,30 +2345,83 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "5524b78a9cafeccad7447a6b0a1dad23",
+      "source_event_id": "1cfe9ccd6034396658668789e309f223",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:05:00Z",
-      "commence_time_mountain": "2026-12-24T12:05:00-07:00",
-      "home_team": "Vitalii Krokhmal",
-      "away_team": "Yaroslav Vorsuliak",
+      "commence_time_utc": "2026-12-25T07:20:00Z",
+      "commence_time_mountain": "2026-12-25T00:20:00-07:00",
+      "home_team": "Serhii Semenets",
+      "away_team": "Mykhailo Khalenko",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Vitalii Krokhmal",
-              "decimal_price": 2.0,
-              "american_price": 100
+              "outcome_name": "Serhii Semenets",
+              "decimal_price": 3.1,
+              "american_price": 210
             },
             {
-              "outcome_name": "Yaroslav Vorsuliak",
+              "outcome_name": "Mykhailo Khalenko",
+              "decimal_price": 1.317,
+              "american_price": -315
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Serhii Semenets",
+            "decimal_price": 3.1,
+            "american_price": 210
+          },
+          {
+            "outcome_name": "Mykhailo Khalenko",
+            "decimal_price": 1.317,
+            "american_price": -315
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "004ca54d6f37408f1e093f1a86ec75d9",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:05:00Z",
+      "commence_time_mountain": "2026-12-25T01:05:00-07:00",
+      "home_team": "Stepan Hryhorenko",
+      "away_team": "Yurii Volkov",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Stepan Hryhorenko",
               "decimal_price": 1.714,
               "american_price": -140
+            },
+            {
+              "outcome_name": "Yurii Volkov",
+              "decimal_price": 2.0,
+              "american_price": 100
             }
           ]
         }
@@ -2489,14 +2436,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Vitalii Krokhmal",
-            "decimal_price": 2.0,
-            "american_price": 100
-          },
-          {
-            "outcome_name": "Yaroslav Vorsuliak",
+            "outcome_name": "Stepan Hryhorenko",
             "decimal_price": 1.714,
             "american_price": -140
+          },
+          {
+            "outcome_name": "Yurii Volkov",
+            "decimal_price": 2.0,
+            "american_price": 100
           }
         ]
       },
@@ -2504,30 +2451,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "86f2c542e8a9faf25b653ee773535c8c",
+      "source_event_id": "728debbfcc2e706bef7a0375e1f5d6d2",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:30:00Z",
-      "commence_time_mountain": "2026-12-24T13:30:00-07:00",
-      "home_team": "Vitek Dvorak",
-      "away_team": "Viktor Vejvoda",
+      "commence_time_utc": "2026-12-25T07:30:00Z",
+      "commence_time_mountain": "2026-12-25T00:30:00-07:00",
+      "home_team": "Tadeas Zika",
+      "away_team": "Michal Vavrecka",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Vitek Dvorak",
-              "decimal_price": 2.2,
-              "american_price": 120
+              "outcome_name": "Tadeas Zika",
+              "decimal_price": 1.488,
+              "american_price": -205
             },
             {
-              "outcome_name": "Viktor Vejvoda",
-              "decimal_price": 1.588,
-              "american_price": -170
+              "outcome_name": "Michal Vavrecka",
+              "decimal_price": 2.45,
+              "american_price": 145
             }
           ]
         }
@@ -2542,14 +2489,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Vitek Dvorak",
-            "decimal_price": 2.2,
-            "american_price": 120
+            "outcome_name": "Tadeas Zika",
+            "decimal_price": 1.488,
+            "american_price": -205
           },
           {
-            "outcome_name": "Viktor Vejvoda",
-            "decimal_price": 1.588,
-            "american_price": -170
+            "outcome_name": "Michal Vavrecka",
+            "decimal_price": 2.45,
+            "american_price": 145
           }
         ]
       },
@@ -2557,30 +2504,83 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "c89f9525a94d793f0965c3558d08f869",
+      "source_event_id": "5c52a6eb2766d67b772cea58487c1066",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T21:45:00Z",
-      "commence_time_mountain": "2026-12-24T14:45:00-07:00",
-      "home_team": "Vladyslav Kovalchuk",
-      "away_team": "Denys Kantarevych",
+      "commence_time_utc": "2026-12-25T07:00:00Z",
+      "commence_time_mountain": "2026-12-25T00:00:00-07:00",
+      "home_team": "Tomas Regner",
+      "away_team": "Milan Kolar",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Vladyslav Kovalchuk",
-              "decimal_price": 1.392,
-              "american_price": -255
+              "outcome_name": "Tomas Regner",
+              "decimal_price": 1.526,
+              "american_price": -190
             },
             {
-              "outcome_name": "Denys Kantarevych",
+              "outcome_name": "Milan Kolar",
+              "decimal_price": 2.35,
+              "american_price": 135
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Tomas Regner",
+            "decimal_price": 1.526,
+            "american_price": -190
+          },
+          {
+            "outcome_name": "Milan Kolar",
+            "decimal_price": 2.35,
+            "american_price": 135
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "62aa015536c3f8eb039f67f7bfce707c",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:50:00Z",
+      "commence_time_mountain": "2026-12-25T00:50:00-07:00",
+      "home_team": "Vadym Kucheriavyi",
+      "away_team": "Dmytro Ponomarenko",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Vadym Kucheriavyi",
               "decimal_price": 2.75,
               "american_price": 175
+            },
+            {
+              "outcome_name": "Dmytro Ponomarenko",
+              "decimal_price": 1.392,
+              "american_price": -255
             }
           ]
         }
@@ -2595,14 +2595,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Vladyslav Kovalchuk",
-            "decimal_price": 1.392,
-            "american_price": -255
-          },
-          {
-            "outcome_name": "Denys Kantarevych",
+            "outcome_name": "Vadym Kucheriavyi",
             "decimal_price": 2.75,
             "american_price": 175
+          },
+          {
+            "outcome_name": "Dmytro Ponomarenko",
+            "decimal_price": 1.392,
+            "american_price": -255
           }
         ]
       },
@@ -2610,30 +2610,30 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "4f3953fbcdcdd2daa2c905d095ad0db0",
+      "source_event_id": "7583cf4c1a820b8af508052bf2c3a447",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T22:15:00Z",
-      "commence_time_mountain": "2026-12-24T15:15:00-07:00",
-      "home_team": "Volodymyr Korobko",
-      "away_team": "Vasyl Moshovskyi",
+      "commence_time_utc": "2026-12-25T07:55:00Z",
+      "commence_time_mountain": "2026-12-25T00:55:00-07:00",
+      "home_team": "Viktor Sydorchuk",
+      "away_team": "Volodymyr Dunas",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Volodymyr Korobko",
-              "decimal_price": 2.2,
-              "american_price": 120
+              "outcome_name": "Viktor Sydorchuk",
+              "decimal_price": 2.25,
+              "american_price": 125
             },
             {
-              "outcome_name": "Vasyl Moshovskyi",
-              "decimal_price": 1.588,
-              "american_price": -170
+              "outcome_name": "Volodymyr Dunas",
+              "decimal_price": 1.556,
+              "american_price": -180
             }
           ]
         }
@@ -2648,14 +2648,14 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Volodymyr Korobko",
-            "decimal_price": 2.2,
-            "american_price": 120
+            "outcome_name": "Viktor Sydorchuk",
+            "decimal_price": 2.25,
+            "american_price": 125
           },
           {
-            "outcome_name": "Vasyl Moshovskyi",
-            "decimal_price": 1.588,
-            "american_price": -170
+            "outcome_name": "Volodymyr Dunas",
+            "decimal_price": 1.556,
+            "american_price": -180
           }
         ]
       },
@@ -2663,30 +2663,83 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "8787898c244e1be67b91d028503552e4",
+      "source_event_id": "404da5ee82868bd0436843af0d2a597e",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T19:35:00Z",
-      "commence_time_mountain": "2026-12-24T12:35:00-07:00",
-      "home_team": "Volodymyr Kuzmych",
-      "away_team": "Avraham Nazrin",
+      "commence_time_utc": "2026-12-25T08:00:00Z",
+      "commence_time_mountain": "2026-12-25T01:00:00-07:00",
+      "home_team": "Viktoria Kurtenko",
+      "away_team": "Ulana Dronova",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Viktoria Kurtenko",
+              "decimal_price": 2.6,
+              "american_price": 160
+            },
+            {
+              "outcome_name": "Ulana Dronova",
+              "decimal_price": 1.435,
+              "american_price": -230
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Viktoria Kurtenko",
+            "decimal_price": 2.6,
+            "american_price": 160
+          },
+          {
+            "outcome_name": "Ulana Dronova",
+            "decimal_price": 1.435,
+            "american_price": -230
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "23646996135f97db52a5d7f61ab83cef",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:05:00Z",
+      "commence_time_mountain": "2026-12-25T01:05:00-07:00",
+      "home_team": "Volodymyr Kuzmych",
+      "away_team": "Oleksandr Pohonov",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
               "outcome_name": "Volodymyr Kuzmych",
-              "decimal_price": 2.0,
-              "american_price": 100
+              "decimal_price": 2.75,
+              "american_price": 175
             },
             {
-              "outcome_name": "Avraham Nazrin",
-              "decimal_price": 1.714,
-              "american_price": -140
+              "outcome_name": "Oleksandr Pohonov",
+              "decimal_price": 1.392,
+              "american_price": -255
             }
           ]
         }
@@ -2702,172 +2755,13 @@
         "outcomes": [
           {
             "outcome_name": "Volodymyr Kuzmych",
-            "decimal_price": 2.0,
-            "american_price": 100
-          },
-          {
-            "outcome_name": "Avraham Nazrin",
-            "decimal_price": 1.714,
-            "american_price": -140
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "f78ff9e6423c729666769c9478b197d5",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T18:35:00Z",
-      "commence_time_mountain": "2026-12-24T11:35:00-07:00",
-      "home_team": "Vsevolod Lytvyn",
-      "away_team": "Yehor Riadynskyi",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Vsevolod Lytvyn",
-              "decimal_price": 2.2,
-              "american_price": 120
-            },
-            {
-              "outcome_name": "Yehor Riadynskyi",
-              "decimal_price": 1.588,
-              "american_price": -170
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Vsevolod Lytvyn",
-            "decimal_price": 2.2,
-            "american_price": 120
-          },
-          {
-            "outcome_name": "Yehor Riadynskyi",
-            "decimal_price": 1.588,
-            "american_price": -170
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "1da1551e60215c645ddfc81b73c32a95",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:25:00Z",
-      "commence_time_mountain": "2026-12-24T13:25:00-07:00",
-      "home_team": "Yan Krol",
-      "away_team": "Kostiantyn Hrynenko",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Yan Krol",
-              "decimal_price": 1.488,
-              "american_price": -205
-            },
-            {
-              "outcome_name": "Kostiantyn Hrynenko",
-              "decimal_price": 2.45,
-              "american_price": 145
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Yan Krol",
-            "decimal_price": 1.488,
-            "american_price": -205
-          },
-          {
-            "outcome_name": "Kostiantyn Hrynenko",
-            "decimal_price": 2.45,
-            "american_price": 145
-          }
-        ]
-      },
-      "is_tt_elite": false
-    },
-    {
-      "source": "parlayapi",
-      "source_event_id": "b110c0c1621e955b9fdbfe2c59edd36d",
-      "sport_key": "table_tennis",
-      "sport_title": "Table Tennis",
-      "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T18:55:00Z",
-      "commence_time_mountain": "2026-12-24T11:55:00-07:00",
-      "home_team": "Yan Krol",
-      "away_team": "Vitalii Kobets",
-      "bookmakers": [
-        {
-          "bookmaker_key": "bovada",
-          "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
-          "source_provider": "parlayapi",
-          "outcomes": [
-            {
-              "outcome_name": "Yan Krol",
-              "decimal_price": 1.392,
-              "american_price": -255
-            },
-            {
-              "outcome_name": "Vitalii Kobets",
-              "decimal_price": 2.75,
-              "american_price": 175
-            }
-          ]
-        }
-      ],
-      "bookmaker_count": 1,
-      "draftkings": null,
-      "consensus": null,
-      "source_reference_price": {
-        "label": "source_reference_price",
-        "bookmaker_key": "bovada",
-        "bookmaker_name": "Bovada",
-        "provider": "parlayapi",
-        "outcomes": [
-          {
-            "outcome_name": "Yan Krol",
-            "decimal_price": 1.392,
-            "american_price": -255
-          },
-          {
-            "outcome_name": "Vitalii Kobets",
             "decimal_price": 2.75,
             "american_price": 175
+          },
+          {
+            "outcome_name": "Oleksandr Pohonov",
+            "decimal_price": 1.392,
+            "american_price": -255
           }
         ]
       },
@@ -2875,28 +2769,28 @@
     },
     {
       "source": "parlayapi",
-      "source_event_id": "0cf865d03ebb3b305766ef9433debee8",
+      "source_event_id": "09947885d1c1cb31f270731b39c9d9e2",
       "sport_key": "table_tennis",
       "sport_title": "Table Tennis",
       "league": "Table Tennis",
-      "commence_time_utc": "2026-12-24T20:35:00Z",
-      "commence_time_mountain": "2026-12-24T13:35:00-07:00",
-      "home_team": "Yehor Riadynskyi",
-      "away_team": "Oleksandr Strutinskiy",
+      "commence_time_utc": "2026-12-25T07:05:00Z",
+      "commence_time_mountain": "2026-12-25T00:05:00-07:00",
+      "home_team": "Yaroslav Kovshun",
+      "away_team": "Stepan Hryhorenko",
       "bookmakers": [
         {
           "bookmaker_key": "bovada",
           "bookmaker_name": "Bovada",
-          "bookmaker_last_update": "2026-12-24T18:40:33Z",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
           "source_provider": "parlayapi",
           "outcomes": [
             {
-              "outcome_name": "Yehor Riadynskyi",
+              "outcome_name": "Yaroslav Kovshun",
               "decimal_price": 1.769,
               "american_price": -130
             },
             {
-              "outcome_name": "Oleksandr Strutinskiy",
+              "outcome_name": "Stepan Hryhorenko",
               "decimal_price": 1.909,
               "american_price": -110
             }
@@ -2913,14 +2807,332 @@
         "provider": "parlayapi",
         "outcomes": [
           {
-            "outcome_name": "Yehor Riadynskyi",
+            "outcome_name": "Yaroslav Kovshun",
             "decimal_price": 1.769,
             "american_price": -130
           },
           {
-            "outcome_name": "Oleksandr Strutinskiy",
+            "outcome_name": "Stepan Hryhorenko",
             "decimal_price": 1.909,
             "american_price": -110
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "12532a41dfe5efb9c4c1def27cd0a549",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:55:00Z",
+      "commence_time_mountain": "2026-12-25T01:55:00-07:00",
+      "home_team": "Yaroslav Stepanchuk",
+      "away_team": "Vadym Slabyshev",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Yaroslav Stepanchuk",
+              "decimal_price": 2.6,
+              "american_price": 160
+            },
+            {
+              "outcome_name": "Vadym Slabyshev",
+              "decimal_price": 1.435,
+              "american_price": -230
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Yaroslav Stepanchuk",
+            "decimal_price": 2.6,
+            "american_price": 160
+          },
+          {
+            "outcome_name": "Vadym Slabyshev",
+            "decimal_price": 1.435,
+            "american_price": -230
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "dde6a2d894f6ade5ae64b10ebb54da76",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:35:00Z",
+      "commence_time_mountain": "2026-12-25T01:35:00-07:00",
+      "home_team": "Yaroslav Vorsuliak",
+      "away_team": "Avraham Nazrin",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Yaroslav Vorsuliak",
+              "decimal_price": 1.526,
+              "american_price": -190
+            },
+            {
+              "outcome_name": "Avraham Nazrin",
+              "decimal_price": 2.35,
+              "american_price": 135
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Yaroslav Vorsuliak",
+            "decimal_price": 1.526,
+            "american_price": -190
+          },
+          {
+            "outcome_name": "Avraham Nazrin",
+            "decimal_price": 2.35,
+            "american_price": 135
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "5b468d592f4e6319a7c5b2ca906063f4",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:05:00Z",
+      "commence_time_mountain": "2026-12-25T00:05:00-07:00",
+      "home_team": "Yaroslav Vorsuliak",
+      "away_team": "Oleksii Rodin",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Yaroslav Vorsuliak",
+              "decimal_price": 1.392,
+              "american_price": -255
+            },
+            {
+              "outcome_name": "Oleksii Rodin",
+              "decimal_price": 2.75,
+              "american_price": 175
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Yaroslav Vorsuliak",
+            "decimal_price": 1.392,
+            "american_price": -255
+          },
+          {
+            "outcome_name": "Oleksii Rodin",
+            "decimal_price": 2.75,
+            "american_price": 175
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "2dfd04ce46a825ed4e6dc75b1587f31a",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T07:00:00Z",
+      "commence_time_mountain": "2026-12-25T00:00:00-07:00",
+      "home_team": "Yurii Zvolynskyi",
+      "away_team": "Mykola Pohorilyi",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Yurii Zvolynskyi",
+              "decimal_price": 2.45,
+              "american_price": 145
+            },
+            {
+              "outcome_name": "Mykola Pohorilyi",
+              "decimal_price": 1.488,
+              "american_price": -205
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Yurii Zvolynskyi",
+            "decimal_price": 2.45,
+            "american_price": 145
+          },
+          {
+            "outcome_name": "Mykola Pohorilyi",
+            "decimal_price": 1.488,
+            "american_price": -205
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "9ca6e394bb89476d9a1e19755e82d1cb",
+      "sport_key": "table_tennis",
+      "sport_title": "Table Tennis",
+      "league": "Table Tennis",
+      "commence_time_utc": "2026-12-25T08:00:00Z",
+      "commence_time_mountain": "2026-12-25T01:00:00-07:00",
+      "home_team": "Yurii Zvolynskyi",
+      "away_team": "Viacheslav Simchuk",
+      "bookmakers": [
+        {
+          "bookmaker_key": "bovada",
+          "bookmaker_name": "Bovada",
+          "bookmaker_last_update": "2026-12-25T06:40:06Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Yurii Zvolynskyi",
+              "decimal_price": 2.95,
+              "american_price": 195
+            },
+            {
+              "outcome_name": "Viacheslav Simchuk",
+              "decimal_price": 1.345,
+              "american_price": -290
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "bovada",
+        "bookmaker_name": "Bovada",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Yurii Zvolynskyi",
+            "decimal_price": 2.95,
+            "american_price": 195
+          },
+          {
+            "outcome_name": "Viacheslav Simchuk",
+            "decimal_price": 1.345,
+            "american_price": -290
+          }
+        ]
+      },
+      "is_tt_elite": false
+    },
+    {
+      "source": "parlayapi",
+      "source_event_id": "756ce94174865e603f6400b401492053",
+      "sport_key": "table_tennis_setka_cup",
+      "sport_title": "Setka Cup",
+      "league": "Setka Cup",
+      "commence_time_utc": "2026-12-25T13:45:00Z",
+      "commence_time_mountain": "2026-12-25T06:45:00-07:00",
+      "home_team": "Buianov Eduard",
+      "away_team": "Spivacov Oleg",
+      "bookmakers": [
+        {
+          "bookmaker_key": "polymarket",
+          "bookmaker_name": "Polymarket",
+          "bookmaker_last_update": "2026-12-25T06:39:46Z",
+          "source_provider": "parlayapi",
+          "outcomes": [
+            {
+              "outcome_name": "Buianov Eduard",
+              "decimal_price": 2.33,
+              "american_price": 133
+            },
+            {
+              "outcome_name": "Spivacov Oleg",
+              "decimal_price": 1.694,
+              "american_price": -144
+            }
+          ]
+        }
+      ],
+      "bookmaker_count": 1,
+      "draftkings": null,
+      "consensus": null,
+      "source_reference_price": {
+        "label": "source_reference_price",
+        "bookmaker_key": "polymarket",
+        "bookmaker_name": "Polymarket",
+        "provider": "parlayapi",
+        "outcomes": [
+          {
+            "outcome_name": "Buianov Eduard",
+            "decimal_price": 2.33,
+            "american_price": 133
+          },
+          {
+            "outcome_name": "Spivacov Oleg",
+            "decimal_price": 1.694,
+            "american_price": -144
           }
         ]
       },
@@ -2928,5 +3140,5 @@
     }
   ],
   "consensus_note": "single-source feed (Bovada via ParlayAPI): prices labeled source_reference_price, NOT consensus.",
-  "content_fingerprint": "accb3edb1a903a4a74a48607ce0e2749f1a41070b44ec5413704c62ef34f7ea8"
+  "content_fingerprint": "28e54b3bad5503bb41de9df20eb9d829ac360df69e8d2482130bea3818732e8a"
 }
